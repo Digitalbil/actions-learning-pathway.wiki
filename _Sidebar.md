@@ -1,0 +1,1 @@
+[![hello-world](https://github.com/Digitalbil/actions-learning-pathway/actions/workflows/hello-world.yml/badge.svg)](https://github.com/Digitalbil/actions-learning-pathway/actions/workflows/hello-world.yml)
